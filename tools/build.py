@@ -312,18 +312,18 @@ OBJECTS: list[Spec] = [
     Spec("rock_fragment_medium", "Gesteinsbrocken mittel", 0.12, lambda: rock(23, (1.0, 0.85, 0.7)), _OWN, hulls=16),
     Spec("rock_boulder", "Gesteinsbrocken groß", 0.3, lambda: rock(42, (1.0, 0.9, 0.75), bumps=24), _OWN),
     # Weltraumschrott
-    Spec("debris_saturn_v_s_ivb", "Raketenoberstufe S-IVB (Saturn V)", 0.7,
+    Spec("debris_saturn_v_s_ivb", "Weltraumschrott: Raketenoberstufe S-IVB (Saturn V)", 0.7,
          _nasa_part(WHITE, "Saturn V Rocket/S-IV b.stl"), _NASA, hulls=24),
-    Spec("debris_iss_wrench", "Schraubenschlüssel von der ISS", 0.2,
+    Spec("debris_iss_wrench", "Weltraumschrott: Schraubenschlüssel von der ISS", 0.2,
          _nasa_part(GREY, "International Space Station Tools/wrench.stl"), _NASA, hulls=12),
-    Spec("debris_solar_panel_fragment", "Solarpaneel-Bruchstück", 0.32, solar_panel_fragment, _OWN),
-    Spec("debris_bent_plate", "Verbogene Trümmerplatte", 0.28, bent_plate, _OWN),
-    Spec("debris_truss_segment", "Gitterstrebe (Bruchstück)", 0.4, truss_segment, _OWN),
-    Spec("debris_fuel_tank", "Treibstofftank", 0.34, fuel_tank, _OWN),
-    Spec("debris_antenna_dish", "Abgebrochene Antennenschüssel", 0.34, antenna_dish, _OWN),
-    Spec("debris_bolt", "Sechskantschraube M12", 0.06, bolt, _OWN),
-    Spec("debris_nozzle", "Triebwerksdüse", 0.24, nozzle, _OWN),
-    Spec("debris_pipe_flange", "Rohrstück mit Flansch", 0.22, pipe_flange, _OWN),
+    Spec("debris_solar_panel_fragment", "Weltraumschrott: Solarpaneel-Bruchstück", 0.32, solar_panel_fragment, _OWN),
+    Spec("debris_bent_plate", "Weltraumschrott: Verbogene Trümmerplatte", 0.28, bent_plate, _OWN),
+    Spec("debris_truss_segment", "Weltraumschrott: Gitterstrebe (Bruchstück)", 0.4, truss_segment, _OWN),
+    Spec("debris_fuel_tank", "Weltraumschrott: Treibstofftank", 0.34, fuel_tank, _OWN),
+    Spec("debris_antenna_dish", "Weltraumschrott: Abgebrochene Antennenschüssel", 0.34, antenna_dish, _OWN),
+    Spec("debris_bolt", "Weltraumschrott: Sechskantschraube M12", 0.06, bolt, _OWN),
+    Spec("debris_nozzle", "Weltraumschrott: Triebwerksdüse", 0.24, nozzle, _OWN),
+    Spec("debris_pipe_flange", "Weltraumschrott: Rohrstück mit Flansch", 0.22, pipe_flange, _OWN),
 ]
 
 

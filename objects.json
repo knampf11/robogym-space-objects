@@ -171,7 +171,7 @@
   },
   {
     "name": "debris_saturn_v_s_ivb",
-    "title": "Raketenoberstufe S-IVB (Saturn V)",
+    "title": "Weltraumschrott: Raketenoberstufe S-IVB (Saturn V)",
     "size_mm": [
       245,
       700,
@@ -181,7 +181,7 @@
   },
   {
     "name": "debris_iss_wrench",
-    "title": "Schraubenschlüssel von der ISS",
+    "title": "Weltraumschrott: Schraubenschlüssel von der ISS",
     "size_mm": [
       58,
       200,
@@ -191,7 +191,7 @@
   },
   {
     "name": "debris_solar_panel_fragment",
-    "title": "Solarpaneel-Bruchstück",
+    "title": "Weltraumschrott: Solarpaneel-Bruchstück",
     "size_mm": [
       320,
       215,
@@ -201,7 +201,7 @@
   },
   {
     "name": "debris_bent_plate",
-    "title": "Verbogene Trümmerplatte",
+    "title": "Weltraumschrott: Verbogene Trümmerplatte",
     "size_mm": [
       280,
       165,
@@ -211,7 +211,7 @@
   },
   {
     "name": "debris_truss_segment",
-    "title": "Gitterstrebe (Bruchstück)",
+    "title": "Weltraumschrott: Gitterstrebe (Bruchstück)",
     "size_mm": [
       400,
       135,
@@ -221,7 +221,7 @@
   },
   {
     "name": "debris_fuel_tank",
-    "title": "Treibstofftank",
+    "title": "Weltraumschrott: Treibstofftank",
     "size_mm": [
       221,
       221,
@@ -231,7 +231,7 @@
   },
   {
     "name": "debris_antenna_dish",
-    "title": "Abgebrochene Antennenschüssel",
+    "title": "Weltraumschrott: Abgebrochene Antennenschüssel",
     "size_mm": [
       340,
       323,
@@ -241,7 +241,7 @@
   },
   {
     "name": "debris_bolt",
-    "title": "Sechskantschraube M12",
+    "title": "Weltraumschrott: Sechskantschraube M12",
     "size_mm": [
       24,
       24,
@@ -251,7 +251,7 @@
   },
   {
     "name": "debris_nozzle",
-    "title": "Triebwerksdüse",
+    "title": "Weltraumschrott: Triebwerksdüse",
     "size_mm": [
       194,
       194,
@@ -261,7 +261,7 @@
   },
   {
     "name": "debris_pipe_flange",
-    "title": "Rohrstück mit Flansch",
+    "title": "Weltraumschrott: Rohrstück mit Flansch",
     "size_mm": [
       130,
       130,
