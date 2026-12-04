@@ -1,0 +1,13 @@
+<mujoco model="model">
+  <asset>
+    <material name="material_0" rgba="0.78 0.79 0.8 1" specular="0.3" shininess="0.3"/>
+    <mesh name="model_visual_0" file="model_visual_0.obj"/>
+    <mesh name="model_collision_0" file="model_collision_0.obj"/>
+  </asset>
+  <worldbody>
+    <body name="model">
+      <geom material="material_0" mesh="model_visual_0" type="mesh" contype="0" conaffinity="0" group="2"/>
+      <geom mesh="model_collision_0" type="mesh" group="3"/>
+    </body>
+  </worldbody>
+</mujoco>

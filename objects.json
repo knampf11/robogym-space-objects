@@ -1,0 +1,272 @@
+[
+  {
+    "name": "satellite_landsat9",
+    "title": "Satellit Landsat 9",
+    "size_mm": [
+      800,
+      526,
+      157
+    ],
+    "source": "NASA 3D Resources (nasa/NASA-3D-Resources, Commit 11ebb4e)"
+  },
+  {
+    "name": "satellite_galileo",
+    "title": "Raumsonde Galileo",
+    "size_mm": [
+      350,
+      600,
+      318
+    ],
+    "source": "NASA 3D Resources (nasa/NASA-3D-Resources, Commit 11ebb4e)"
+  },
+  {
+    "name": "satellite_cygnss",
+    "title": "Kleinsatellit CYGNSS",
+    "size_mm": [
+      500,
+      82,
+      161
+    ],
+    "source": "NASA 3D Resources (nasa/NASA-3D-Resources, Commit 11ebb4e)"
+  },
+  {
+    "name": "satellite_cubesat_1u",
+    "title": "CubeSat 1U",
+    "size_mm": [
+      104,
+      104,
+      114
+    ],
+    "source": "NASA 3D Resources (nasa/NASA-3D-Resources, Commit 11ebb4e)"
+  },
+  {
+    "name": "satellite_dart",
+    "title": "Raumsonde DART",
+    "size_mm": [
+      600,
+      66,
+      81
+    ],
+    "source": "NASA 3D Resources (nasa/NASA-3D-Resources, Commit 11ebb4e)"
+  },
+  {
+    "name": "rock_bennu",
+    "title": "Gesteinsbrocken Bennu (Asteroid)",
+    "size_mm": [
+      243,
+      250,
+      245
+    ],
+    "source": "NASA 3D Resources (nasa/NASA-3D-Resources, Commit 11ebb4e)"
+  },
+  {
+    "name": "rock_geographos",
+    "title": "Gesteinsbrocken Geographos (Asteroid)",
+    "size_mm": [
+      350,
+      165,
+      137
+    ],
+    "source": "NASA 3D Resources (nasa/NASA-3D-Resources, Commit 11ebb4e)"
+  },
+  {
+    "name": "rock_kleopatra",
+    "title": "Gesteinsbrocken Kleopatra (Asteroid)",
+    "size_mm": [
+      300,
+      113,
+      129
+    ],
+    "source": "NASA 3D Resources (nasa/NASA-3D-Resources, Commit 11ebb4e)"
+  },
+  {
+    "name": "rock_itokawa",
+    "title": "Gesteinsbrocken Itokawa (Asteroid)",
+    "size_mm": [
+      300,
+      278,
+      82
+    ],
+    "source": "NASA 3D Resources (nasa/NASA-3D-Resources, Commit 11ebb4e)"
+  },
+  {
+    "name": "rock_toutatis",
+    "title": "Gesteinsbrocken Toutatis (Asteroid)",
+    "size_mm": [
+      199,
+      400,
+      167
+    ],
+    "source": "NASA 3D Resources (nasa/NASA-3D-Resources, Commit 11ebb4e)"
+  },
+  {
+    "name": "rock_eros",
+    "title": "Gesteinsbrocken Eros (Asteroid)",
+    "size_mm": [
+      400,
+      370,
+      70
+    ],
+    "source": "NASA 3D Resources (nasa/NASA-3D-Resources, Commit 11ebb4e)"
+  },
+  {
+    "name": "rock_mithra",
+    "title": "Gesteinsbrocken Mithra (Asteroid)",
+    "size_mm": [
+      200,
+      122,
+      140
+    ],
+    "source": "NASA 3D Resources (nasa/NASA-3D-Resources, Commit 11ebb4e)"
+  },
+  {
+    "name": "rock_golevka",
+    "title": "Gesteinsbrocken Golevka (Asteroid)",
+    "size_mm": [
+      107,
+      125,
+      150
+    ],
+    "source": "NASA 3D Resources (nasa/NASA-3D-Resources, Commit 11ebb4e)"
+  },
+  {
+    "name": "rock_1996hw1",
+    "title": "Gesteinsbrocken 1996 HW1 (Asteroid)",
+    "size_mm": [
+      200,
+      79,
+      87
+    ],
+    "source": "NASA 3D Resources (nasa/NASA-3D-Resources, Commit 11ebb4e)"
+  },
+  {
+    "name": "rock_fragment_small",
+    "title": "Gesteinssplitter klein",
+    "size_mm": [
+      60,
+      53,
+      33
+    ],
+    "source": "prozedural erzeugt (tools/build.py)"
+  },
+  {
+    "name": "rock_fragment_medium",
+    "title": "Gesteinsbrocken mittel",
+    "size_mm": [
+      120,
+      106,
+      90
+    ],
+    "source": "prozedural erzeugt (tools/build.py)"
+  },
+  {
+    "name": "rock_boulder",
+    "title": "Gesteinsbrocken groß",
+    "size_mm": [
+      300,
+      267,
+      248
+    ],
+    "source": "prozedural erzeugt (tools/build.py)"
+  },
+  {
+    "name": "debris_saturn_v_s_ivb",
+    "title": "Raketenoberstufe S-IVB (Saturn V)",
+    "size_mm": [
+      245,
+      700,
+      254
+    ],
+    "source": "NASA 3D Resources (nasa/NASA-3D-Resources, Commit 11ebb4e)"
+  },
+  {
+    "name": "debris_iss_wrench",
+    "title": "Schraubenschlüssel von der ISS",
+    "size_mm": [
+      58,
+      200,
+      46
+    ],
+    "source": "NASA 3D Resources (nasa/NASA-3D-Resources, Commit 11ebb4e)"
+  },
+  {
+    "name": "debris_solar_panel_fragment",
+    "title": "Solarpaneel-Bruchstück",
+    "size_mm": [
+      320,
+      215,
+      126
+    ],
+    "source": "prozedural erzeugt (tools/build.py)"
+  },
+  {
+    "name": "debris_bent_plate",
+    "title": "Verbogene Trümmerplatte",
+    "size_mm": [
+      280,
+      165,
+      144
+    ],
+    "source": "prozedural erzeugt (tools/build.py)"
+  },
+  {
+    "name": "debris_truss_segment",
+    "title": "Gitterstrebe (Bruchstück)",
+    "size_mm": [
+      400,
+      135,
+      135
+    ],
+    "source": "prozedural erzeugt (tools/build.py)"
+  },
+  {
+    "name": "debris_fuel_tank",
+    "title": "Treibstofftank",
+    "size_mm": [
+      221,
+      221,
+      340
+    ],
+    "source": "prozedural erzeugt (tools/build.py)"
+  },
+  {
+    "name": "debris_antenna_dish",
+    "title": "Abgebrochene Antennenschüssel",
+    "size_mm": [
+      340,
+      323,
+      141
+    ],
+    "source": "prozedural erzeugt (tools/build.py)"
+  },
+  {
+    "name": "debris_bolt",
+    "title": "Sechskantschraube M12",
+    "size_mm": [
+      24,
+      24,
+      60
+    ],
+    "source": "prozedural erzeugt (tools/build.py)"
+  },
+  {
+    "name": "debris_nozzle",
+    "title": "Triebwerksdüse",
+    "size_mm": [
+      194,
+      194,
+      240
+    ],
+    "source": "prozedural erzeugt (tools/build.py)"
+  },
+  {
+    "name": "debris_pipe_flange",
+    "title": "Rohrstück mit Flansch",
+    "size_mm": [
+      130,
+      130,
+      220
+    ],
+    "source": "prozedural erzeugt (tools/build.py)"
+  }
+]
