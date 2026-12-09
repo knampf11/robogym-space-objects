@@ -38,6 +38,7 @@ im Katalog eine andere Größe angeben.
 | `debris_bolt` | Sechskantschraube M12 | prozedural |
 | `debris_nozzle` | Triebwerksdüse | prozedural |
 | `debris_pipe_flange` | Rohrstück mit Flansch | prozedural |
+| `fish` | Fisch | prozedural |
 
 `objects.json` enthält je Objekt Anzeigename, Maße und Quelle; RoboGym liest daraus die Namen
 für die Suche.

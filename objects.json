@@ -268,5 +268,15 @@
       220
     ],
     "source": "prozedural erzeugt (tools/build.py)"
+  },
+  {
+    "name": "fish",
+    "title": "Fisch",
+    "size_mm": [
+      300,
+      97,
+      145
+    ],
+    "source": "prozedural erzeugt (tools/build.py)"
   }
 ]

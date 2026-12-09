@@ -50,6 +50,8 @@ GREY = (0.55, 0.56, 0.58, 1.0)
 DARK = (0.25, 0.26, 0.28, 1.0)
 CELL = (0.1, 0.16, 0.42, 1.0)
 WHITE = (0.9, 0.9, 0.88, 1.0)
+ORANGE = (0.96, 0.5, 0.12, 1.0)
+FIN = (0.98, 0.68, 0.3, 1.0)
 ROCK = [(0.45, 0.42, 0.38, 1.0), (0.38, 0.36, 0.34, 1.0), (0.52, 0.47, 0.4, 1.0), (0.33, 0.32, 0.31, 1.0)]
 
 
@@ -274,6 +276,43 @@ def pipe_flange() -> list[Part]:
     return parts
 
 
+def fish() -> list[Part]:
+    """Fisch: stromlinienförmiger Körper (zum Schwanz verjüngt), Gabelschwanz, Flossen, Augen."""
+    body = trimesh.creation.icosphere(subdivisions=4)
+    v = body.vertices * np.array([0.5, 0.13, 0.22])
+    t = np.clip(-v[:, 0] / 0.5, 0.0, 1.0)  # 0 in der Mitte, 1 am Schwanzansatz
+    v[:, 1:] *= (1 - 0.6 * t ** 1.5)[:, None]
+    v[:, 2] += 0.03 * (v[:, 0] / 0.5) ** 2  # leicht gewölbter Rücken
+    body.vertices = v
+    trimesh.repair.fix_normals(body)
+
+    def fin(*outline, half=0.008):
+        """Flache Flosse aus einem Umriss: (x, z) in der Mittelebene oder (x, y, z) waagerecht; Dicke 2*half."""
+        normal = np.array([0.0, 1.0, 0.0]) if len(outline[0]) == 2 else np.array([0.0, 0.0, 1.0])
+        pts = []
+        for p in outline:
+            p = np.array([p[0], 0.0, p[1]]) if len(p) == 2 else np.asarray(p, float)
+            pts += [p + normal * half, p - normal * half]
+        return hull(pts)
+
+    parts = [
+        Part(body, ORANGE),
+        # Schwanzflosse (Gabel aus zwei Lappen), Rückenflosse, Afterflosse
+        Part(fin((-0.44, 0.01), (-0.47, 0.05), (-0.8, 0.3), (-0.7, 0.03)), FIN, True),
+        Part(fin((-0.44, -0.01), (-0.47, -0.05), (-0.8, -0.26), (-0.7, -0.03)), FIN, True),
+        Part(fin((0.16, 0.17), (-0.02, 0.37), (-0.12, 0.34), (-0.26, 0.12)), FIN, True),
+        Part(fin((-0.14, -0.12), (-0.28, -0.26), (-0.36, -0.22), (-0.36, -0.07)), FIN, True),
+    ]
+    for s in (1, -1):  # Brustflossen und Augen links/rechts
+        parts.append(Part(fin((0.22, 0.08 * s, -0.05), (0.04, 0.2 * s, -0.13), (0.1, 0.21 * s, -0.09),
+                              (0.18, 0.08 * s, -0.02)), FIN, True))
+        eye = trimesh.creation.icosphere(subdivisions=2, radius=0.042)
+        parts.append(Part(_place(eye, (0.33, 0.082 * s, 0.06), None), WHITE, True))
+        pupil = trimesh.creation.icosphere(subdivisions=2, radius=0.022)
+        parts.append(Part(_place(pupil, (0.345, 0.112 * s, 0.062), None), DARK, True))
+    return parts
+
+
 # --------------------------------------------------------------- Objektliste
 def _nasa_part(color, *files, offsets=None, convex=False) -> Callable[[], list[Part]]:
     return lambda: [Part(nasa(*files, offsets=offsets), color, convex)]
@@ -325,6 +364,8 @@ OBJECTS: list[Spec] = [
     Spec("debris_bolt", "Weltraumschrott: Sechskantschraube M12", 0.06, bolt, _OWN),
     Spec("debris_nozzle", "Weltraumschrott: Triebwerksdüse", 0.24, nozzle, _OWN),
     Spec("debris_pipe_flange", "Weltraumschrott: Rohrstück mit Flansch", 0.22, pipe_flange, _OWN),
+    # Sonstiges
+    Spec("fish", "Fisch", 0.3, fish, _OWN, threshold=0.03),
 ]
 
 
