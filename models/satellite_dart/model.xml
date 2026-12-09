@@ -5,6 +5,16 @@
     <mesh name="model_collision_0" file="model_collision_0.obj"/>
     <mesh name="model_collision_1" file="model_collision_1.obj"/>
     <mesh name="model_collision_2" file="model_collision_2.obj"/>
+    <mesh name="model_collision_3" file="model_collision_3.obj"/>
+    <mesh name="model_collision_4" file="model_collision_4.obj"/>
+    <mesh name="model_collision_5" file="model_collision_5.obj"/>
+    <mesh name="model_collision_6" file="model_collision_6.obj"/>
+    <mesh name="model_collision_7" file="model_collision_7.obj"/>
+    <mesh name="model_collision_8" file="model_collision_8.obj"/>
+    <mesh name="model_collision_9" file="model_collision_9.obj"/>
+    <mesh name="model_collision_10" file="model_collision_10.obj"/>
+    <mesh name="model_collision_11" file="model_collision_11.obj"/>
+    <mesh name="model_collision_12" file="model_collision_12.obj"/>
   </asset>
   <worldbody>
     <body name="model">
@@ -12,6 +22,16 @@
       <geom mesh="model_collision_0" type="mesh" group="3"/>
       <geom mesh="model_collision_1" type="mesh" group="3"/>
       <geom mesh="model_collision_2" type="mesh" group="3"/>
+      <geom mesh="model_collision_3" type="mesh" group="3"/>
+      <geom mesh="model_collision_4" type="mesh" group="3"/>
+      <geom mesh="model_collision_5" type="mesh" group="3"/>
+      <geom mesh="model_collision_6" type="mesh" group="3"/>
+      <geom mesh="model_collision_7" type="mesh" group="3"/>
+      <geom mesh="model_collision_8" type="mesh" group="3"/>
+      <geom mesh="model_collision_9" type="mesh" group="3"/>
+      <geom mesh="model_collision_10" type="mesh" group="3"/>
+      <geom mesh="model_collision_11" type="mesh" group="3"/>
+      <geom mesh="model_collision_12" type="mesh" group="3"/>
     </body>
   </worldbody>
 </mujoco>

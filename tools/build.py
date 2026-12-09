@@ -295,7 +295,7 @@ OBJECTS: list[Spec] = [
         SILVER, "CubeSat/CubeSat bottom.stl", "CubeSat/CubeSat middle.stl", "CubeSat/CubeSat top.stl",
         offsets=[(0, 0, 0), (-0.5, -0.6, 8.8), (0, 0, 105.2)]), _NASA, threshold=0.03, hulls=30),
     Spec("satellite_dart", "Raumsonde DART", 0.6, _nasa_part(GREY, "Double Asteroid Redirection Test (DART)/"
-         "Double Asteroid Redirection Test (DART).stl"), _NASA, threshold=0.05, hulls=32),
+         "Double Asteroid Redirection Test (DART).stl"), _NASA, threshold=0.03, hulls=-1),
     # Gesteinsbrocken: Asteroiden-Formmodelle (NASA), verkleinert
     Spec("rock_bennu", "Gesteinsbrocken Bennu (Asteroid)", 0.25, _nasa_part(ROCK[1], _A("101955 Bennu")), _NASA),
     Spec("rock_geographos", "Gesteinsbrocken Geographos (Asteroid)", 0.35,
