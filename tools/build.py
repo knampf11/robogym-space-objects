@@ -286,13 +286,14 @@ _A = "Asteroid {0}/Asteroid {0}.stl".format
 OBJECTS: list[Spec] = [
     # Satelliten
     Spec("satellite_landsat9", "Satellit Landsat 9", 0.8, _nasa_part(SILVER, "Landsat 9/Landsat 9.stl"),
-         _NASA, threshold=0.05, hulls=32),
-    Spec("satellite_galileo", "Raumsonde Galileo", 0.6, _nasa_part(GOLD, "Galileo/Galileo.stl"), _NASA, hulls=32),
+         _NASA, threshold=0.03, hulls=-1),
+    Spec("satellite_galileo", "Raumsonde Galileo", 0.6, _nasa_part(GOLD, "Galileo/Galileo.stl"), _NASA,
+         threshold=0.03, hulls=-1),
     Spec("satellite_cygnss", "Kleinsatellit CYGNSS", 0.5, _nasa_part(SILVER, "Cyclone Global Navigation Satellite "
          "System (CYGNSS)/Cyclone Global Navigation Satellite System (CYGNSS).stl"), _NASA, threshold=0.04),
     Spec("satellite_cubesat_1u", "CubeSat 1U", 0.1135, _nasa_part(
         SILVER, "CubeSat/CubeSat bottom.stl", "CubeSat/CubeSat middle.stl", "CubeSat/CubeSat top.stl",
-        offsets=[(0, 0, 0), (-0.5, -0.6, 8.8), (0, 0, 105.2)], convex=True), _NASA),  # außen ein Quader
+        offsets=[(0, 0, 0), (-0.5, -0.6, 8.8), (0, 0, 105.2)]), _NASA, threshold=0.03, hulls=30),
     Spec("satellite_dart", "Raumsonde DART", 0.6, _nasa_part(GREY, "Double Asteroid Redirection Test (DART)/"
          "Double Asteroid Redirection Test (DART).stl"), _NASA, threshold=0.05, hulls=32),
     # Gesteinsbrocken: Asteroiden-Formmodelle (NASA), verkleinert
@@ -313,7 +314,7 @@ OBJECTS: list[Spec] = [
     Spec("rock_boulder", "Gesteinsbrocken groß", 0.3, lambda: rock(42, (1.0, 0.9, 0.75), bumps=24), _OWN),
     # Weltraumschrott
     Spec("debris_saturn_v_s_ivb", "Weltraumschrott: Raketenoberstufe S-IVB (Saturn V)", 0.7,
-         _nasa_part(WHITE, "Saturn V Rocket/S-IV b.stl"), _NASA, hulls=24),
+         _nasa_part(WHITE, "Saturn V Rocket/S-IV b.stl"), _NASA, threshold=0.03, hulls=-1),
     Spec("debris_iss_wrench", "Weltraumschrott: Schraubenschlüssel von der ISS", 0.2,
          _nasa_part(GREY, "International Space Station Tools/wrench.stl"), _NASA, hulls=12),
     Spec("debris_solar_panel_fragment", "Weltraumschrott: Solarpaneel-Bruchstück", 0.32, solar_panel_fragment, _OWN),

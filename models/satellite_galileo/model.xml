@@ -34,6 +34,45 @@
     <mesh name="model_collision_29" file="model_collision_29.obj"/>
     <mesh name="model_collision_30" file="model_collision_30.obj"/>
     <mesh name="model_collision_31" file="model_collision_31.obj"/>
+    <mesh name="model_collision_32" file="model_collision_32.obj"/>
+    <mesh name="model_collision_33" file="model_collision_33.obj"/>
+    <mesh name="model_collision_34" file="model_collision_34.obj"/>
+    <mesh name="model_collision_35" file="model_collision_35.obj"/>
+    <mesh name="model_collision_36" file="model_collision_36.obj"/>
+    <mesh name="model_collision_37" file="model_collision_37.obj"/>
+    <mesh name="model_collision_38" file="model_collision_38.obj"/>
+    <mesh name="model_collision_39" file="model_collision_39.obj"/>
+    <mesh name="model_collision_40" file="model_collision_40.obj"/>
+    <mesh name="model_collision_41" file="model_collision_41.obj"/>
+    <mesh name="model_collision_42" file="model_collision_42.obj"/>
+    <mesh name="model_collision_43" file="model_collision_43.obj"/>
+    <mesh name="model_collision_44" file="model_collision_44.obj"/>
+    <mesh name="model_collision_45" file="model_collision_45.obj"/>
+    <mesh name="model_collision_46" file="model_collision_46.obj"/>
+    <mesh name="model_collision_47" file="model_collision_47.obj"/>
+    <mesh name="model_collision_48" file="model_collision_48.obj"/>
+    <mesh name="model_collision_49" file="model_collision_49.obj"/>
+    <mesh name="model_collision_50" file="model_collision_50.obj"/>
+    <mesh name="model_collision_51" file="model_collision_51.obj"/>
+    <mesh name="model_collision_52" file="model_collision_52.obj"/>
+    <mesh name="model_collision_53" file="model_collision_53.obj"/>
+    <mesh name="model_collision_54" file="model_collision_54.obj"/>
+    <mesh name="model_collision_55" file="model_collision_55.obj"/>
+    <mesh name="model_collision_56" file="model_collision_56.obj"/>
+    <mesh name="model_collision_57" file="model_collision_57.obj"/>
+    <mesh name="model_collision_58" file="model_collision_58.obj"/>
+    <mesh name="model_collision_59" file="model_collision_59.obj"/>
+    <mesh name="model_collision_60" file="model_collision_60.obj"/>
+    <mesh name="model_collision_61" file="model_collision_61.obj"/>
+    <mesh name="model_collision_62" file="model_collision_62.obj"/>
+    <mesh name="model_collision_63" file="model_collision_63.obj"/>
+    <mesh name="model_collision_64" file="model_collision_64.obj"/>
+    <mesh name="model_collision_65" file="model_collision_65.obj"/>
+    <mesh name="model_collision_66" file="model_collision_66.obj"/>
+    <mesh name="model_collision_67" file="model_collision_67.obj"/>
+    <mesh name="model_collision_68" file="model_collision_68.obj"/>
+    <mesh name="model_collision_69" file="model_collision_69.obj"/>
+    <mesh name="model_collision_70" file="model_collision_70.obj"/>
   </asset>
   <worldbody>
     <body name="model">
@@ -70,6 +109,45 @@
       <geom mesh="model_collision_29" type="mesh" group="3"/>
       <geom mesh="model_collision_30" type="mesh" group="3"/>
       <geom mesh="model_collision_31" type="mesh" group="3"/>
+      <geom mesh="model_collision_32" type="mesh" group="3"/>
+      <geom mesh="model_collision_33" type="mesh" group="3"/>
+      <geom mesh="model_collision_34" type="mesh" group="3"/>
+      <geom mesh="model_collision_35" type="mesh" group="3"/>
+      <geom mesh="model_collision_36" type="mesh" group="3"/>
+      <geom mesh="model_collision_37" type="mesh" group="3"/>
+      <geom mesh="model_collision_38" type="mesh" group="3"/>
+      <geom mesh="model_collision_39" type="mesh" group="3"/>
+      <geom mesh="model_collision_40" type="mesh" group="3"/>
+      <geom mesh="model_collision_41" type="mesh" group="3"/>
+      <geom mesh="model_collision_42" type="mesh" group="3"/>
+      <geom mesh="model_collision_43" type="mesh" group="3"/>
+      <geom mesh="model_collision_44" type="mesh" group="3"/>
+      <geom mesh="model_collision_45" type="mesh" group="3"/>
+      <geom mesh="model_collision_46" type="mesh" group="3"/>
+      <geom mesh="model_collision_47" type="mesh" group="3"/>
+      <geom mesh="model_collision_48" type="mesh" group="3"/>
+      <geom mesh="model_collision_49" type="mesh" group="3"/>
+      <geom mesh="model_collision_50" type="mesh" group="3"/>
+      <geom mesh="model_collision_51" type="mesh" group="3"/>
+      <geom mesh="model_collision_52" type="mesh" group="3"/>
+      <geom mesh="model_collision_53" type="mesh" group="3"/>
+      <geom mesh="model_collision_54" type="mesh" group="3"/>
+      <geom mesh="model_collision_55" type="mesh" group="3"/>
+      <geom mesh="model_collision_56" type="mesh" group="3"/>
+      <geom mesh="model_collision_57" type="mesh" group="3"/>
+      <geom mesh="model_collision_58" type="mesh" group="3"/>
+      <geom mesh="model_collision_59" type="mesh" group="3"/>
+      <geom mesh="model_collision_60" type="mesh" group="3"/>
+      <geom mesh="model_collision_61" type="mesh" group="3"/>
+      <geom mesh="model_collision_62" type="mesh" group="3"/>
+      <geom mesh="model_collision_63" type="mesh" group="3"/>
+      <geom mesh="model_collision_64" type="mesh" group="3"/>
+      <geom mesh="model_collision_65" type="mesh" group="3"/>
+      <geom mesh="model_collision_66" type="mesh" group="3"/>
+      <geom mesh="model_collision_67" type="mesh" group="3"/>
+      <geom mesh="model_collision_68" type="mesh" group="3"/>
+      <geom mesh="model_collision_69" type="mesh" group="3"/>
+      <geom mesh="model_collision_70" type="mesh" group="3"/>
     </body>
   </worldbody>
 </mujoco>
